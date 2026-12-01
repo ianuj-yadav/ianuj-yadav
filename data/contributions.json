@@ -1,17 +1,17 @@
 {
   "username": "ianuj-yadav",
-  "generated_at": "2026-11-30T05:01:05Z",
+  "generated_at": "2026-12-01T12:56:15Z",
   "range": {
     "start": "2025-11-30",
-    "end": "2026-11-30"
+    "end": "2026-12-01"
   },
-  "total_contributions": 544,
-  "active_days": 100,
+  "total_contributions": 545,
+  "active_days": 101,
   "avg_per_active_day": 5.4,
   "current_streak": {
-    "length": 0,
-    "start": null,
-    "end": null
+    "length": 1,
+    "start": "2026-11-30",
+    "end": "2026-11-30"
   },
   "longest_streak": {
     "length": 32,
@@ -73,7 +73,11 @@
     },
     {
       "month": "2026-11",
-      "total": 36
+      "total": 37
+    },
+    {
+      "month": "2026-12",
+      "total": 0
     }
   ],
   "days": [
@@ -1539,6 +1543,10 @@
     },
     {
       "date": "2026-11-30",
+      "count": 1
+    },
+    {
+      "date": "2026-12-01",
       "count": 0
     }
   ]
